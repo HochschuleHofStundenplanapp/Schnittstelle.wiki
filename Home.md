@@ -1,0 +1,5 @@
+# Inhaltsverzeichnis
+
+* Schnittstellenbeschreibung
+* Anfrageformat
+* Antwortformat
