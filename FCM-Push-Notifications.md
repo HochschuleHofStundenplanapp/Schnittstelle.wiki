@@ -1,6 +1,7 @@
-[Aktuell noch nicht ganz fertig!]
+# [Doku noch nicht ganz fertig!]
 
-# Für Push Benachrichtigungen registrieren
+## Für Push Benachrichtigungen registrieren  
+(funktioniert im Moment noch nicht ganz, aber wenn dann so:)  
 Dazu muss an folgende URL  
 https://app.hof-university.de/soap/fcm_register_user.php  
 folgendes per POST-Methode geschickt werden:
