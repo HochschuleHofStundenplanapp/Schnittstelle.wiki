@@ -1,6 +1,9 @@
-Dazu muss an folgende URL
+[Aktuell noch nicht ganz fertig!]
 
-folgendes geschickt werden:
+# Für Push Benachrichtigungen registrieren
+Dazu muss an folgende URL  
+https://app.hof-university.de/soap/fcm_register_user.php  
+folgendes per POST-Methode geschickt werden:
 - der Token des Gerätes
 - eine JSON mit den SplusName's der Vorlesungen für die man Benachrichtigungen erhalten möchte im folgenden Format:
 ["vorlesung_id" : "splusname"]
