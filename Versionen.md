@@ -1,10 +1,10 @@
 # 3.3 (auf app.hof-university.de)
 - bei folgenden Methoden wird nun anstatt der ID's der Vorlesungen, nun der splusname der Vorlesungen mit übergeben:
--- getSchedule() (optionaler 4.ter Parameter)
--- getMySchedule()
--- getMergedSchedule() (optionaler 4.ter Parameter)
--- getChanges() (optionaler 4.ter Parameter)
--Außerdem besteht die Möglichkeit sich für Push-Benachrichtigungen per FCM (Firebase Cloud Messaging) zu registrieren.
+ - getSchedule() (optionaler 4.ter Parameter)
+ - getMySchedule()
+ - getMergedSchedule() (optionaler 4.ter Parameter)
+ - getChanges() (optionaler 4.ter Parameter)
+- Außerdem besteht die Möglichkeit sich für Push-Benachrichtigungen per FCM (Firebase Cloud Messaging) zu registrieren.
 
 # 3.2
 
