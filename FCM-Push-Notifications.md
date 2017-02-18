@@ -18,7 +18,7 @@ z.B.:
             {"vorlesung_id":"UED_Inf§igünther_2%48176 $ 2"},  
         ] 
     
-Zu beachten ist das dabei die alten registrierten SplusName's überschrieben werden  
+**Wichtig:** Die alten registrierten SplusName's werden überschrieben  
   
   
 Vollständiges Beispiel für die Daten die per POST an den OutputStreamWriter der URLConnection geschickt werden müssen:  
