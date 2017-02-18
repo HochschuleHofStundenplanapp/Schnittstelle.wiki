@@ -6,8 +6,7 @@
  - getChanges() (optionaler 4.ter Parameter)
 - Außerdem besteht die Möglichkeit sich für Push-Benachrichtigungen per FCM (Firebase Cloud Messaging) zu registrieren.
 
-# 3.2
-
+# 3.2 (auf www.hof-university.de)
 - Bei getMySchedule werden nun auch Comment mit übergeben
 - Bei getChanges kann man nun auch eine Anfrage stellen mit nur ID's um für die ID's die Änderungen zu bekommen
 - Fix das man auch Änderungen für das kommende Jahr bekommt
