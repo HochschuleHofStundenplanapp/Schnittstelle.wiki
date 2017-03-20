@@ -31,11 +31,11 @@ Es muss der [FCM Service](https://firebase.google.com/docs/) in die App integrie
 
 Wenn dann eine Benachrichtigung einkommt beinhaltet sie folgende Felder mit folgenden Inhalten:  
 
-      'data' => array(  
-        'notification_type' => 'change'  
-      )  
-      'notification' => array(  
-        'title' => 'Neue Änderung',  
-        'body' => 'für das Fach LABELDESFACHES',  
-        'sound' => 'default'  
-      )  
+    'data' => array(  
+      'notification_type' => 'change'  
+    )  
+    'notification' => array(  
+      'title' => 'Neue Änderung',  
+      'body' => 'für das Fach LABELDESFACHES',  
+      'sound' => 'default'  
+    )  
