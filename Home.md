@@ -1,5 +1,5 @@
-
-Aktuelle Schnittstellendokumentation wird im iOS WIKI gepflegt. Nach Erstellung der App zieht die Beschreibung hierhin um.
+Unter 
 
 https://github.com/HochschuleHofStundenplanapp/iOS-App/wiki/Schnittstellen-zum-Server 
 
+gibt es die Beschreibung der Schnittstelle mit Stand vom Sommer 2016.
