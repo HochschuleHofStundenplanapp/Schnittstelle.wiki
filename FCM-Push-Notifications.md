@@ -39,3 +39,10 @@ Wenn dann eine Benachrichtigung einkommt beinhaltet sie folgende Felder mit folg
       'body' => 'für das Fach LABELDESFACHES',  
       'sound' => 'default'  
     )  
+
+## Serverseitige Informationen
+### Tabellen  
+#### fcm_nutzer
+Speichert die Nutzer FCM-Tokens und die Vorlesungen die sie gewählt haben
+#### fcm_verlegungen
+Speichert die ID der Verlegungen und die ID der zugehörigen Vorlesung der bereits gesendeten Benachrichtigungen
