@@ -1,33 +1,33 @@
 # Stundenplan- und Stundenplanänderungen #
 
-https://www.hof-university.de/soap/client.php
+https://apptest.hof-university.de/soap/client.php
 
 Benutzer: soapuser
 PW: F%98z&12 
 
 ## Alle Studiengänge
-https://www.hof-university.de/soap/client.php?f=alleStudiengaenge
+https://apptest.hof-university.de/soap/client.php?f=alleStudiengaenge
 
 ## Studiengang nach STGNR
 hier am Beispiel des Studiengang VInf:
-https://www.hof-university.de/soap/client.php?f=Studiengang&stg=VInf
+https://apptest.hof-university.de/soap/client.php?f=Studiengang&stg=VInf
 
 ## Semester nach STGNR
 Am Beispiel von Sprachen (Sprachenzentrum)
-https://www.hof-university.de/soap/client.php?f=Semester&stg=Sprache
+https://apptest.hof-university.de/soap/client.php?f=Semester&stg=Sprache
 
 ## FachSemester nach Bezeichnung
 
 Am Beispiel von Betriebswirtschaft
-https://www.hof-university.de/soap/client.php?f=FachSemester&stg=Betriebswirtschaft
+https://apptest.hof-university.de/soap/client.php?f=FachSemester&stg=Betriebswirtschaft
 
 ## Stundenplan
 
-https://www.hof-university.de/soap/client.php?f=Stundenplan&stg=Betriebswirtschaft&sem=2a
+https://apptest.hof-university.de/soap/client.php?f=Stundenplan&stg=Betriebswirtschaft&sem=2a
 
 ## Stundenplanänderungen
 
-https://www.hof-university.de/soap/client.php?f=Stundenplanaenderungen&stg=Betriebswirtschaft&sem=2a
+https://apptest.hof-university.de/soap/client.php?f=Stundenplanaenderungen&stg=Betriebswirtschaft&sem=2a
 
 # Primussportal #
 
